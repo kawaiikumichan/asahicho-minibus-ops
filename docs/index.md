@@ -19,7 +19,7 @@
 
     <h2 style="text-align: center; color: #333; margin-bottom: 20px; border: none;">📚 マニュアル・コンテンツ</h2>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+    <div class="asahi-card-grid" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
         
         <a href="00_Philosophy/coaching_code/" style="text-decoration: none; flex: 1 1 300px; color: inherit; text-align: left;">
             <div style="background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; height: 100%; box-sizing: border-box; box-shadow: 0 2px 5px rgba(0,0,0,0.05); text-align: left;">
