@@ -21,46 +21,48 @@
 
     <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
         
-        <a href="00_Philosophy/coaching_code/" style="text-decoration: none; flex: 1 1 300px; color: inherit;">
-            <div style="background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; height: 100%; transition: 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
-                <h3 style="color: #d32f2f; margin-top: 0; border-bottom: 2px solid #ffebee; padding-bottom: 10px;">
+        <a href="00_Philosophy/coaching_code/" style="text-decoration: none; flex: 1 1 300px; color: inherit; text-align: left;">
+            <div style="background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; height: 100%; box-sizing: border-box; box-shadow: 0 2px 5px rgba(0,0,0,0.05); text-align: left;">
+                <h3 style="color: #d32f2f; margin: 0 0 12px 0; border-bottom: 2px solid #ffebee; padding-bottom: 10px; text-align: left;">
                     🔥 １．理念・行動規範
                 </h3>
-                <p style="font-size: 0.9em; color: #666;">
-                    「FUN & GUN」哲学や、コーチ・保護者の行動規範（Code of Conduct）について。暴言・暴力の根絶。
+                <p style="font-size: 0.9em; color: #666; margin: 0; padding: 0; text-align: left; text-indent: 0; line-height: 1.7;">
+                    「FUN &amp; GUN」哲学や、コーチ・保護者の行動規範（Code of Conduct）について。暴言・暴力の根絶。
                 </p>
             </div>
         </a>
 
-        <a href="01_Coaching_Logics/ltad/" style="text-decoration: none; flex: 1 1 300px; color: inherit;">
-            <div style="background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; height: 100%; transition: 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
-                <h3 style="color: #1976d2; margin-top: 0; border-bottom: 2px solid #e3f2fd; padding-bottom: 10px;">
+        <a href="01_Coaching_Logics/ltad/" style="text-decoration: none; flex: 1 1 300px; color: inherit; text-align: left;">
+            <div style="background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; height: 100%; box-sizing: border-box; box-shadow: 0 2px 5px rgba(0,0,0,0.05); text-align: left;">
+                <h3 style="color: #1976d2; margin: 0 0 12px 0; border-bottom: 2px solid #e3f2fd; padding-bottom: 10px; text-align: left;">
                     🧠 ２．育成理論（LTAD）
                 </h3>
-                <p style="font-size: 0.9em; color: #666;">
+                <p style="font-size: 0.9em; color: #666; margin: 0; padding: 0; text-align: left; text-indent: 0; line-height: 1.7;">
                     22歳への逆算。スキャモンの発育曲線に基づく「今やるべき指導」の科学的根拠。
                 </p>
             </div>
         </a>
 
-        <a href="02_Training_Drills/practice_planning/" style="text-decoration: none; flex: 1 1 300px; color: inherit;">
-            <div style="background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; height: 100%; transition: 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
-                <h3 style="color: #388e3c; margin-top: 0; border-bottom: 2px solid #e8f5e9; padding-bottom: 10px;">
+        <a href="02_Training_Drills/practice_planning/" style="text-decoration: none; flex: 1 1 300px; color: inherit; text-align: left;">
+            <div style="background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; height: 100%; box-sizing: border-box; box-shadow: 0 2px 5px rgba(0,0,0,0.05); text-align: left;">
+                <h3 style="color: #388e3c; margin: 0 0 12px 0; border-bottom: 2px solid #e8f5e9; padding-bottom: 10px; text-align: left;">
                     🏀 ３．練習ドリル・計画
                 </h3>
-                <p style="font-size: 0.9em; color: #666;">
-                    <strong>New!</strong> シュート＆パスの基礎理論を追加。<br>
+                <p style="font-size: 0.9em; color: #666; margin: 0 0 8px 0; padding: 0; text-align: left; text-indent: 0; line-height: 1.7;">
+                    <strong style="color: #333;">New!</strong> シュート＆パスの基礎理論を追加。
+                </p>
+                <p style="font-size: 0.9em; color: #666; margin: 0; padding: 0; text-align: left; text-indent: 0; line-height: 1.7;">
                     5-Outオフェンスやコーディネーショントレーニングの詳細。
                 </p>
             </div>
         </a>
 
-        <a href="03_Operations/organization/" style="text-decoration: none; flex: 1 1 300px; color: inherit;">
-            <div style="background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; height: 100%; transition: 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
-                <h3 style="color: #fbc02d; margin-top: 0; border-bottom: 2px solid #fffde7; padding-bottom: 10px;">
+        <a href="03_Operations/organization/" style="text-decoration: none; flex: 1 1 300px; color: inherit; text-align: left;">
+            <div style="background: white; border: 1px solid #ddd; border-radius: 10px; padding: 20px; height: 100%; box-sizing: border-box; box-shadow: 0 2px 5px rgba(0,0,0,0.05); text-align: left;">
+                <h3 style="color: #fbc02d; margin: 0 0 12px 0; border-bottom: 2px solid #fffde7; padding-bottom: 10px; text-align: left;">
                     🏢 ４．管理・運営・安全
                 </h3>
-                <p style="font-size: 0.9em; color: #666;">
+                <p style="font-size: 0.9em; color: #666; margin: 0; padding: 0; text-align: left; text-indent: 0; line-height: 1.7;">
                     組織図、緊急時対応（EAP）、保護者ガイドライン、TOマニュアルなど。
                 </p>
             </div>
