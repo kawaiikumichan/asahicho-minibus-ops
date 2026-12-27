@@ -3,7 +3,7 @@
     <div style="background: linear-gradient(135deg, #1a237e 0%, #0d47a1 100%); color: white; padding: 40px 20px; border-radius: 12px; text-align: center; margin-bottom: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
         <h1 style="margin: 0; font-size: 2.2em; border: none; color: white;">旭町MBC 運営・育成マニュアル</h1>
         <div style="margin-top: 10px; font-size: 1.1em; opacity: 0.9; text-align: center;">
-            一般社団法人 ASAHI CLUB_1
+            一般社団法人 ASAHI CLUB
         </div>
         <div style="margin-top: 25px; display: inline-block; background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 30px; border: 1px solid rgba(255,255,255,0.3);">
             <strong>スローガン： 「10年後の自分に感謝される成長を」</strong>
@@ -13,8 +13,7 @@
     <div style="background-color: #fff3e0; border: 1px solid #ffe0b2; padding: 15px; border-radius: 8px; margin-bottom: 30px;">
         <strong style="color: #e65100;">📢 2026年度 新体制について</strong>
         <p style="margin: 5px 0 0 0; font-size: 0.95em;">
-            私たちは「一般社団法人 ASAHI CLUB（総合型地域スポーツクラブ）」への移行を目指しています。<br>
-            目先の勝利よりも、選手の未来と健康を守る「LTAD（長期選手育成）」を最優先します。
+            目先の勝利よりも、選手の未来と健康を守る「長期選手育成」を最優先します。
         </p>
     </div>
 
