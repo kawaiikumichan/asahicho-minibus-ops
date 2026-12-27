@@ -10,11 +10,22 @@
 }
 
 /* 3. 改行の魔法：エディタで改行した場所をそのまま画面に反映させる */
-/* これが「改行がうまくいかない」を解決する核心部です */
 .md-content p, .md-content li {
     white-space: pre-wrap !important;
     margin-bottom: 0.5em;
     line-height: 1.7;
+}
+
+/* カード内は空白・改行のそのまま反映を解除し、左揃えに固定 */
+.md-content a[href*="00_Philosophy"] p,
+.md-content a[href*="01_Coaching_Logics"] p,
+.md-content a[href*="02_Training_Drills"] p,
+.md-content a[href*="03_Operations"] p {
+    white-space: normal !important;
+    text-align: left !important;
+    text-indent: 0 !important;
+    margin-left: 0 !important;
+    padding-left: 0 !important;
 }
 
 /* 4. サイドメニューの微調整 */
